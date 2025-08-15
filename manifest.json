@@ -1,0 +1,135 @@
+{
+  "name": "Sapumal Aryarathne - Mechanical Engineer Portfolio",
+  "short_name": "Sapumal Portfolio",
+  "description": "Mechanical Engineering Portfolio showcasing CAD designs, web development skills and engineering projects",
+  "start_url": "/mech-me/",
+  "scope": "/mech-me/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait-primary",
+  "categories": ["portfolio", "engineering", "developer"],
+  "lang": "en",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/mech-me/icons/windows11/SmallTile.scale-100.png",
+      "sizes": "71x71",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mech-me/icons/windows11/SmallTile.scale-125.png",
+      "sizes": "89x89",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mech-me/icons/windows11/SmallTile.scale-150.png",
+      "sizes": "107x107",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mech-me/icons/windows11/SmallTile.scale-200.png",
+      "sizes": "142x142",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mech-me/icons/windows11/SmallTile.scale-400.png",
+      "sizes": "284x284",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mech-me/icons/windows11/Square150x150Logo.scale-100.png",
+      "sizes": "150x150",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mech-me/icons/windows11/Square150x150Logo.scale-125.png",
+      "sizes": "188x188",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mech-me/icons/windows11/Square150x150Logo.scale-150.png",
+      "sizes": "225x225",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mech-me/icons/windows11/Square150x150Logo.scale-200.png",
+      "sizes": "300x300",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mech-me/icons/windows11/Square150x150Logo.scale-400.png",
+      "sizes": "600x600",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mech-me/icons/android/android-launchericon-512-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mech-me/icons/android/android-launchericon-192-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mech-me/icons/android/android-launchericon-144-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mech-me/icons/android/android-launchericon-96-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mech-me/icons/android/android-launchericon-72-72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mech-me/icons/android/android-launchericon-48-48.png",
+      "sizes": "48x48",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Projects",
+      "short_name": "Projects",
+      "description": "View my engineering and development projects",
+      "url": "/mech-me/#projects",
+      "icons": [{ "src": "/mech-me/icons/android/android-launchericon-96-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Skills",
+      "short_name": "Skills",
+      "description": "View my technical skills and expertise",
+      "url": "/mech-me/#skills",
+      "icons": [{ "src": "/mech-me/icons/android/android-launchericon-96-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Contact",
+      "short_name": "Contact",
+      "description": "Get in touch with me",
+      "url": "/mech-me/#contact",
+      "icons": [{ "src": "/mech-me/icons/android/android-launchericon-96-96.png", "sizes": "96x96" }]
+    }
+  ]
+}
